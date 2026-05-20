@@ -1,0 +1,27 @@
+{
+  "name": "astra-bot",
+  "version": "1.0.0",
+  "description": "ASTRA — retro AI study companion for Cambridge A-Level students",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "deploy": "ts-node src/deploy-commands.ts"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "openai": "^4.28.0",
+    "better-sqlite3": "^9.4.3",
+    "dotenv": "^16.4.4",
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.11.17",
+    "@types/node-cron": "^3.0.11",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
